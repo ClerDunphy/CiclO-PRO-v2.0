@@ -1,0 +1,10 @@
+package com.clara.ciclo.presentation.login
+
+/**
+ * UI state for the Login screen.
+ */
+data class LoginUiState(
+    val isLoading: Boolean = false,
+    val isLoggedIn: Boolean = false,
+    val errorMessage: String? = null
+)
